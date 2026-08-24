@@ -1,0 +1,1817 @@
+:root {
+
+    --marrom-escuro: #32170c;
+    --marrom: #552a16;
+    --marrom-medio: #75401f;
+
+    --caramelo: #a56a3f;
+
+    --creme: #f8eee2;
+    --creme-claro: #fffaf5;
+
+    --bege: #ead7c2;
+
+    --texto: #402315;
+
+    --branco: #ffffff;
+
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    background: var(--creme-claro);
+
+    color: var(--texto);
+
+    font-family: "Montserrat", sans-serif;
+
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+button {
+    font-family: inherit;
+}
+
+
+/* =====================
+   HEADER
+===================== */
+
+.header {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    background: rgba(255,250,245,.95);
+
+    backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid #ead8c7;
+
+}
+
+
+.nav {
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    min-height: 85px;
+
+    padding: 0 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+}
+
+
+.logo {
+
+    display: flex;
+
+    flex-direction: column;
+
+    line-height: .9;
+
+}
+
+
+.logo-small {
+
+    font-size: 9px;
+
+    letter-spacing: 4px;
+
+    font-weight: 700;
+
+}
+
+
+.logo-name {
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 40px;
+
+    font-style: italic;
+
+    font-weight: 700;
+
+}
+
+
+.logo-sub {
+
+    font-size: 7px;
+
+    letter-spacing: 3px;
+
+}
+
+
+nav {
+
+    display: flex;
+
+    gap: 30px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+nav a:hover {
+
+    color: var(--caramelo);
+
+}
+
+
+.cart-button {
+
+    border: none;
+
+    background: var(--marrom);
+
+    color: white;
+
+    border-radius: 50px;
+
+    padding: 11px 15px;
+
+    display: flex;
+
+    gap: 7px;
+
+    align-items: center;
+
+    cursor: pointer;
+
+}
+
+
+.cart-button b {
+
+    width: 22px;
+
+    height: 22px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    color: var(--marrom);
+
+    display: grid;
+
+    place-items: center;
+
+    font-size: 10px;
+
+}
+
+
+/* =====================
+   HERO
+===================== */
+
+.hero {
+
+    background:
+
+        radial-gradient(
+            circle at 80% 30%,
+            #e5c3a6,
+            transparent 30%
+        ),
+
+        linear-gradient(
+            135deg,
+            #f2dfcd,
+            #fffaf5
+        );
+
+    padding: 100px 20px;
+
+}
+
+
+.hero-content {
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 70px;
+
+}
+
+
+.eyebrow {
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    font-weight: 700;
+
+    color: var(--marrom-medio);
+
+    display: block;
+
+    margin-bottom: 15px;
+
+}
+
+
+.hero h1 {
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(50px, 6vw, 80px);
+
+    line-height: .85;
+
+}
+
+
+.hero h1 em {
+
+    color: var(--marrom-medio);
+
+}
+
+
+.hero p {
+
+    max-width: 550px;
+
+    margin: 25px 0;
+
+    line-height: 1.8;
+
+    color: #70513e;
+
+}
+
+
+.hero-buttons {
+
+    display: flex;
+
+    gap: 12px;
+
+}
+
+
+.btn {
+
+    padding: 14px 23px;
+
+    border-radius: 50px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+}
+
+
+.primary {
+
+    background: var(--marrom);
+
+    color: white;
+
+}
+
+
+.secondary {
+
+    border: 1px solid var(--marrom);
+
+}
+
+
+/* =====================
+   ILUSTRAÇÃO HERO
+===================== */
+
+.hero-illustration {
+
+    height: 440px;
+
+    position: relative;
+
+}
+
+
+.hero-circle {
+
+    width: 370px;
+
+    height: 370px;
+
+    border-radius: 50%;
+
+    background: #f1ddc8;
+
+    border: 2px solid #b9825c;
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 50%;
+
+    transform: translate(-50%,-50%);
+
+}
+
+
+.hero-decoration {
+
+    position: absolute;
+
+    z-index: 5;
+
+}
+
+
+.heart {
+
+    font-size: 60px;
+
+    color: var(--marrom);
+
+    top: 20px;
+
+    right: 80px;
+
+}
+
+
+/* BOLO GRANDE */
+
+.illustration-cake {
+
+    position: absolute;
+
+    z-index: 4;
+
+    width: 250px;
+
+    height: 210px;
+
+    left: 50%;
+
+    bottom: 55px;
+
+    transform: translateX(-50%);
+
+}
+
+
+.cake-top {
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    background: #542812;
+
+    border: 5px solid #3b1b0d;
+
+}
+
+
+.cake-top span {
+
+    display: inline-block;
+
+    width: 12px;
+
+    height: 12px;
+
+    background: #c0875b;
+
+    border-radius: 50%;
+
+    margin: 7px;
+
+}
+
+
+.cake-cream {
+
+    height: 25px;
+
+    background: #fff2df;
+
+}
+
+
+.cake-middle {
+
+    height: 55px;
+
+    background: #653218;
+
+}
+
+
+.cake-bottom {
+
+    height: 45px;
+
+    background: #4a210f;
+
+    border-radius: 0 0 18px 18px;
+
+}
+
+
+.cake-plate {
+
+    position: absolute;
+
+    width: 300px;
+
+    height: 20px;
+
+    background: #ead5bd;
+
+    border: 2px solid #704020;
+
+    border-radius: 50%;
+
+    bottom: -8px;
+
+    left: -25px;
+
+}
+
+
+/* POT */
+
+.illustration-pot {
+
+    position: absolute;
+
+    z-index: 6;
+
+    width: 120px;
+
+    height: 145px;
+
+    left: 25px;
+
+    bottom: 60px;
+
+    border-radius: 10px 10px 25px 25px;
+
+    background: rgba(255,255,255,.35);
+
+    border: 2px solid #a97b59;
+
+    overflow: hidden;
+
+}
+
+
+.pot-cream {
+
+    height: 30px;
+
+    background: #fff0d9;
+
+}
+
+
+.pot-chocolate {
+
+    height: 32px;
+
+    background: #55250f;
+
+}
+
+
+.pot-label {
+
+    position: absolute;
+
+    left: 15px;
+
+    right: 15px;
+
+    top: 50px;
+
+    background: #6a3518;
+
+    color: #fff0dc;
+
+    border-radius: 8px;
+
+    padding: 10px 4px;
+
+    text-align: center;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 14px;
+
+}
+
+
+.pot-lid {
+
+    height: 8px;
+
+    background: #d6b99d;
+
+}
+
+
+/* ALFAJOR HERO */
+
+.illustration-alfajor {
+
+    position: absolute;
+
+    z-index: 5;
+
+    width: 110px;
+
+    height: 85px;
+
+    right: 15px;
+
+    bottom: 65px;
+
+    transform: rotate(8deg);
+
+}
+
+
+.alfajor-top {
+
+    height: 30px;
+
+    background: #5a2811;
+
+    border-radius: 50%;
+
+}
+
+
+.alfajor-filling {
+
+    height: 25px;
+
+    background: #d5985f;
+
+}
+
+
+.alfajor-bottom {
+
+    height: 30px;
+
+    background: #4b200e;
+
+    border-radius: 50%;
+
+}
+
+
+/* =====================
+   PRODUTOS
+===================== */
+
+.products-section {
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    padding: 100px 20px;
+
+}
+
+
+.brown-section {
+
+    max-width: none;
+
+    padding-left: max(20px, calc((100% - 1110px)/2));
+
+    padding-right: max(20px, calc((100% - 1110px)/2));
+
+    background: var(--marrom-escuro);
+
+    color: white;
+
+}
+
+
+.section-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: end;
+
+    margin-bottom: 40px;
+
+    gap: 20px;
+
+}
+
+
+.section-header h2 {
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 55px;
+
+    line-height: .9;
+
+}
+
+
+.price {
+
+    background: var(--marrom);
+
+    color: white;
+
+    padding: 12px 18px;
+
+    border-radius: 50px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+}
+
+
+.light {
+
+    color: #e8c8ac;
+
+}
+
+
+.light-price {
+
+    background: white;
+
+    color: var(--marrom);
+
+}
+
+
+.products-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 18px;
+
+}
+
+
+.product-card {
+
+    background: white;
+
+    color: var(--texto);
+
+    border: 1px solid #ead5c1;
+
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    transition: .25s;
+
+}
+
+
+.product-card:hover {
+
+    transform: translateY(-7px);
+
+    box-shadow: 0 20px 45px rgba(47,20,8,.16);
+
+}
+
+
+/* =====================
+   ÁREA DAS ILUSTRAÇÕES
+===================== */
+
+.product-illustration {
+
+    height: 230px;
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            #fff9f1,
+            #ead8c5
+        );
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+/* =====================
+   POTINHO
+===================== */
+
+.mini-pot {
+
+    width: 115px;
+
+    height: 145px;
+
+    border-radius: 8px 8px 22px 22px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    border: 3px solid #9d704e;
+
+    background: #fff;
+
+    box-shadow: 0 15px 25px rgba(60,30,10,.15);
+
+}
+
+
+.pot-layer {
+
+    height: 34px;
+
+}
+
+
+.chocolate {
+
+    background: #56250f;
+
+}
+
+
+.cream {
+
+    background: #fff0d7;
+
+}
+
+
+.cream-light {
+
+    background: #fff8eb;
+
+}
+
+
+.pink {
+
+    background: #f5c4b7;
+
+}
+
+
+.green {
+
+    background: #d9e0b0;
+
+}
+
+
+.orange {
+
+    background: #e5a35d;
+
+}
+
+
+.yellow {
+
+    background: #f4ce72;
+
+}
+
+
+.pot-lid {
+
+    position: absolute;
+
+    left: -4px;
+
+    right: -4px;
+
+    top: -3px;
+
+    height: 13px;
+
+    background: rgba(255,255,255,.65);
+
+    border: 2px solid #9d704e;
+
+}
+
+
+.pot-topping-white {
+
+    position: absolute;
+
+    width: 75px;
+
+    height: 22px;
+
+    background: #fff7e8;
+
+    border-radius: 50%;
+
+    top: 5px;
+
+    left: 17px;
+
+}
+
+
+.strawberries {
+
+    position: absolute;
+
+    top: 8px;
+
+    left: 15px;
+
+    color: #b53b2f;
+
+    letter-spacing: 4px;
+
+}
+
+
+.grapes {
+
+    position: absolute;
+
+    top: 8px;
+
+    left: 18px;
+
+    color: #65723c;
+
+    letter-spacing: 3px;
+
+}
+
+
+.passion {
+
+    position: absolute;
+
+    top: 8px;
+
+    left: 28px;
+
+    color: #7b4a17;
+
+}
+
+
+.two-hearts {
+
+    position: absolute;
+
+    top: 5px;
+
+    left: 25px;
+
+    color: #5a2711;
+
+}
+
+
+/* =====================
+   CONES
+===================== */
+
+.cone-area {
+
+    background: #f4e5d4;
+
+}
+
+
+.cone {
+
+    position: relative;
+
+    width: 115px;
+
+    height: 180px;
+
+}
+
+
+.cone-body {
+
+    position: absolute;
+
+    bottom: 5px;
+
+    left: 20px;
+
+    width: 75px;
+
+    height: 120px;
+
+    background:
+
+        repeating-linear-gradient(
+            45deg,
+            #c88e55,
+            #c88e55 8px,
+            #b97940 8px,
+            #b97940 11px
+        );
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        58% 100%,
+        42% 100%
+    );
+
+}
+
+
+.cone-cream {
+
+    position: absolute;
+
+    z-index: 2;
+
+    width: 100px;
+
+    height: 90px;
+
+    top: 0;
+
+    left: 7px;
+
+    border-radius: 50% 50% 45% 45%;
+
+    display: grid;
+
+    place-items: center;
+
+    font-size: 25px;
+
+}
+
+
+.chocolate-cone {
+
+    background: #56250f;
+
+    color: #d99a65;
+
+}
+
+
+.ninho-cone {
+
+    background: #fff1d7;
+
+    color: #9c704f;
+
+}
+
+
+.strawberry-cone {
+
+    background: #f5d2c5;
+
+    color: #b63e37;
+
+}
+
+
+.grape-cone {
+
+    background: #dfe3b9;
+
+    color: #68733f;
+
+}
+
+
+.lemon-cone {
+
+    background: #e4edb0;
+
+    color: #76863b;
+
+}
+
+
+.passion-cone {
+
+    background: #f4d17d;
+
+    color: #87521d;
+
+}
+
+
+/* =====================
+   ALFAJOR
+===================== */
+
+.alfajor-grid {
+
+    max-width: 650px;
+
+    grid-template-columns: repeat(2,1fr);
+
+}
+
+
+.alfajor {
+
+    width: 145px;
+
+    height: 115px;
+
+    position: relative;
+
+    transform: rotate(-4deg);
+
+}
+
+
+.alfajor-layer {
+
+    position: absolute;
+
+    left: 0;
+
+    width: 145px;
+
+}
+
+
+.alfajor-layer.top {
+
+    top: 0;
+
+    height: 48px;
+
+    border-radius: 50%;
+
+    background: #54230e;
+
+}
+
+
+.alfajor-layer.filling {
+
+    top: 37px;
+
+    height: 45px;
+
+    background: #d89a60;
+
+}
+
+
+.alfajor-layer.bottom {
+
+    top: 65px;
+
+    height: 48px;
+
+    border-radius: 50%;
+
+    background: #431b0c;
+
+}
+
+
+.chocolate-lines {
+
+    position: absolute;
+
+    z-index: 5;
+
+    top: 15px;
+
+    left: 25px;
+
+    color: #c88d61;
+
+    font-size: 15px;
+
+}
+
+
+.alfajor.white .alfajor-layer.top {
+
+    background: #fff1dd;
+
+}
+
+
+.alfajor.white .alfajor-layer.bottom {
+
+    background: #f9e8d2;
+
+}
+
+
+.alfajor.white .alfajor-layer.filling {
+
+    background: #b98254;
+
+}
+
+
+.white-lines {
+
+    position: absolute;
+
+    z-index: 5;
+
+    top: 15px;
+
+    left: 25px;
+
+    color: #caa27d;
+
+}
+
+
+/* =====================
+   INFORMAÇÕES
+===================== */
+
+.product-info {
+
+    padding: 20px;
+
+}
+
+
+.product-info h3 {
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 25px;
+
+    line-height: 1;
+
+    margin-bottom: 10px;
+
+}
+
+
+.product-info p {
+
+    font-size: 11px;
+
+    line-height: 1.6;
+
+    color: #765a47;
+
+    min-height: 38px;
+
+}
+
+
+.product-bottom {
+
+    margin-top: 18px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+.product-bottom strong {
+
+    font-size: 14px;
+
+}
+
+
+.add-btn {
+
+    border: none;
+
+    background: var(--marrom);
+
+    color: white;
+
+    padding: 9px 12px;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+}
+
+
+.add-btn:hover {
+
+    background: var(--marrom-escuro);
+
+}
+
+
+/* =====================
+   CONTATO
+===================== */
+
+.contact {
+
+    padding: 0 20px 100px;
+
+}
+
+
+.contact-box {
+
+    max-width: 1110px;
+
+    margin: auto;
+
+    padding: 50px;
+
+    border-radius: 30px;
+
+    background: var(--marrom);
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+}
+
+
+.contact-box h2 {
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 50px;
+
+    line-height: .9;
+
+}
+
+
+.contact-box p {
+
+    margin-top: 15px;
+
+    color: #ead7c6;
+
+}
+
+
+.whatsapp {
+
+    background: white;
+
+    color: var(--marrom);
+
+    padding: 15px 22px;
+
+    border-radius: 50px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+}
+
+
+/* =====================
+   FOOTER
+===================== */
+
+footer {
+
+    background: var(--marrom-escuro);
+
+    color: white;
+
+    padding: 50px 20px 30px;
+
+}
+
+
+.footer-content {
+
+    max-width: 1110px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: end;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+}
+
+
+.footer-logo {
+
+    display: flex;
+
+    flex-direction: column;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 30px;
+
+}
+
+
+.footer-logo strong {
+
+    font-style: italic;
+
+    font-size: 40px;
+
+}
+
+
+.footer-logo small {
+
+    font-family: Montserrat, sans-serif;
+
+    font-size: 8px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.footer-links {
+
+    display: flex;
+
+    gap: 20px;
+
+    font-size: 11px;
+
+}
+
+
+.footer-content p {
+
+    width: 100%;
+
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255,255,255,.15);
+
+    color: #c8ad98;
+
+    font-size: 10px;
+
+}
+
+
+/* =====================
+   CARRINHO
+===================== */
+
+.overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(20,8,3,.55);
+
+    z-index: 200;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition: .3s;
+
+}
+
+
+.overlay.active {
+
+    opacity: 1;
+
+    pointer-events: auto;
+
+}
+
+
+.cart {
+
+    position: fixed;
+
+    z-index: 300;
+
+    top: 0;
+
+    right: -430px;
+
+    width: min(420px,100%);
+
+    height: 100vh;
+
+    background: #fffaf5;
+
+    transition: .3s;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+.cart.active {
+
+    right: 0;
+
+}
+
+
+.cart-header {
+
+    padding: 25px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    border-bottom: 1px solid #ead6c2;
+
+}
+
+
+.cart-header h2 {
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 40px;
+
+}
+
+
+.close-cart {
+
+    border: none;
+
+    background: none;
+
+    font-size: 32px;
+
+    cursor: pointer;
+
+}
+
+
+.cart-items {
+
+    flex: 1;
+
+    overflow-y: auto;
+
+    padding: 20px;
+
+}
+
+
+.empty-cart {
+
+    text-align: center;
+
+    margin-top: 70px;
+
+    color: #775a47;
+
+    line-height: 1.8;
+
+}
+
+
+.cart-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    border-bottom: 1px solid #ead6c2;
+
+    padding: 15px 0;
+
+    gap: 10px;
+
+}
+
+
+.cart-item h4 {
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 20px;
+
+}
+
+
+.qty {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 8px;
+
+}
+
+
+.qty button {
+
+    width: 25px;
+
+    height: 25px;
+
+    border-radius: 50%;
+
+    border: 1px solid #c9a88e;
+
+    background: white;
+
+    cursor: pointer;
+
+}
+
+
+.cart-footer {
+
+    padding: 20px;
+
+    border-top: 1px solid #ead6c2;
+
+}
+
+
+.total {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 15px;
+
+}
+
+
+.checkout {
+
+    width: 100%;
+
+    border: none;
+
+    background: #25d366;
+
+    color: white;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+}
+
+
+/* =====================
+   RESPONSIVO
+===================== */
+
+@media(max-width:950px) {
+
+    nav {
+        display: none;
+    }
+
+
+    .hero-content {
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+    }
+
+
+    .hero p {
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+    }
+
+
+    .hero-buttons {
+
+        justify-content: center;
+
+    }
+
+
+    .hero-illustration {
+
+        max-width: 450px;
+
+        width: 100%;
+
+        margin: auto;
+
+    }
+
+
+    .products-grid {
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+}
+
+
+@media(max-width:600px) {
+
+    .logo-name {
+        font-size: 32px;
+    }
+
+
+    .cart-button span {
+        display: none;
+    }
+
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+
+    .section-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+
+    .section-header h2 {
+        font-size: 43px;
+    }
+
+
+    .products-grid,
+    .alfajor-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .product-illustration {
+
+        height: 260px;
+
+    }
+
+
+    .contact-box {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 35px 25px;
+
+    }
+
+
+    .contact-box h2 {
+        font-size: 40px;
+    }
+
+
+    .footer-links {
+
+        width: 100%;
+
+        flex-wrap: wrap;
+
+    }
+
+}

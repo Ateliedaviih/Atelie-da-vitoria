@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ateliê da Vitória | Doces Artesanais</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =========================
+     CABEÇALHO
+========================= -->
+
+<header class="header">
+
+    <div class="nav">
+
+        <a href="#inicio" class="logo">
+
+            <span class="logo-small">
+                ATELIÊ DA
+            </span>
+
+            <span class="logo-name">
+                Vitória
+            </span>
+
+            <span class="logo-sub">
+                DOCES ARTESANAIS
+            </span>
+
+        </a>
+
+        <nav>
+            <a href="#bolos">Bolos de Pote</a>
+            <a href="#cones">Cones</a>
+            <a href="#alfajores">Alfajores</a>
+        </nav>
+
+        <button class="cart-button" onclick="abrirCarrinho()">
+            🛒
+            <span>Carrinho</span>
+            <b id="cartCount">0</b>
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+
+            <span class="eyebrow">
+                FEITO COM AMOR EM CADA DETALHE
+            </span>
+
+            <h1>
+                Doces artesanais
+                <br>
+                <em>feitos para encantar.</em>
+            </h1>
+
+            <p>
+                Bolos de pote, cones trufados e alfajores
+                preparados com carinho para deixar
+                seus momentos ainda mais especiais.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#bolos" class="btn primary">
+                    Ver cardápio
+                </a>
+
+                <a href="#contato" class="btn secondary">
+                    Fazer encomenda
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ILUSTRAÇÃO PRINCIPAL -->
+
+        <div class="hero-illustration">
+
+            <div class="hero-circle"></div>
+
+            <div class="hero-decoration heart">
+                ♡
+            </div>
+
+            <div class="illustration-cake">
+
+                <div class="cake-top">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+                <div class="cake-cream"></div>
+
+                <div class="cake-middle"></div>
+
+                <div class="cake-cream"></div>
+
+                <div class="cake-bottom"></div>
+
+                <div class="cake-plate"></div>
+
+            </div>
+
+            <div class="illustration-pot">
+
+                <div class="pot-cream"></div>
+
+                <div class="pot-chocolate"></div>
+
+                <div class="pot-cream"></div>
+
+                <div class="pot-chocolate"></div>
+
+                <div class="pot-label">
+                    Feito<br>
+                    com amor ♡
+                </div>
+
+            </div>
+
+            <div class="illustration-alfajor">
+
+                <div class="alfajor-top"></div>
+                <div class="alfajor-filling"></div>
+                <div class="alfajor-bottom"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     BOLOS DE POTE
+========================= -->
+
+<section class="products-section" id="bolos">
+
+    <div class="section-header">
+
+        <div>
+            <span class="eyebrow">
+                01 · BOLOS DE POTE
+            </span>
+
+            <h2>
+                Escolha seu sabor favorito
+            </h2>
+        </div>
+
+        <span class="price">
+            R$ 10,00 cada
+        </span>
+
+    </div>
+
+
+    <div class="products-grid">
+
+
+        <!-- BOLO 1 -->
+
+        <article class="product-card">
+
+            <div class="product-illustration">
+
+                <div class="mini-pot">
+
+                    <div class="pot-layer chocolate"></div>
+                    <div class="pot-layer cream"></div>
+                    <div class="pot-layer chocolate"></div>
+                    <div class="pot-layer cream"></div>
+
+                    <div class="pot-sprinkles"></div>
+
+                    <div class="pot-lid"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    Chocolate com Ninho
+                </h3>
+
+                <p>
+                    Bolo de chocolate com recheio
+                    cremoso de leite Ninho.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        R$ 10,00
+                    </strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto(
+                        'Bolo de Chocolate com Ninho',
+                        10
+                        )">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- BOLO 2 -->
+
+        <article class="product-card">
+
+            <div class="product-illustration">
+
+                <div class="mini-pot">
+
+                    <div class="pot-layer cream"></div>
+                    <div class="pot-layer cream-light"></div>
+                    <div class="pot-layer cream"></div>
+
+                    <div class="pot-topping-white"></div>
+
+                    <div class="pot-lid"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Ninho</h3>
+
+                <p>
+                    Massa leve com recheio
+                    cremoso de Ninho.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 10,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Bolo de Ninho',10)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- BOLO 3 -->
+
+        <article class="product-card">
+
+            <div class="product-illustration">
+
+                <div class="mini-pot">
+
+                    <div class="pot-layer cream"></div>
+                    <div class="pot-layer pink"></div>
+                    <div class="pot-layer cream"></div>
+
+                    <div class="strawberries">
+
+                        ♥ ♥ ♥
+
+                    </div>
+
+                    <div class="pot-lid"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Ninho com Morango</h3>
+
+                <p>
+                    Creme de Ninho com
+                    pedaços de morango.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 10,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Bolo de Ninho com Morango',10)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- BOLO 4 -->
+
+        <article class="product-card">
+
+            <div class="product-illustration">
+
+                <div class="mini-pot">
+
+                    <div class="pot-layer cream"></div>
+                    <div class="pot-layer green"></div>
+                    <div class="pot-layer cream"></div>
+
+                    <div class="grapes">
+                        ● ● ●
+                    </div>
+
+                    <div class="pot-lid"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Ninho com Uva</h3>
+
+                <p>
+                    Creme de Ninho com
+                    uvas frescas.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 10,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Bolo de Ninho com Uva',10)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- BOLO 5 -->
+
+        <article class="product-card">
+
+            <div class="product-illustration">
+
+                <div class="mini-pot">
+
+                    <div class="pot-layer orange"></div>
+                    <div class="pot-layer chocolate"></div>
+                    <div class="pot-layer orange"></div>
+
+                    <div class="pot-chocolate-drip"></div>
+
+                    <div class="pot-lid"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Cenoura com Chocolate</h3>
+
+                <p>
+                    Bolo de cenoura com
+                    recheio de chocolate.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 10,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Bolo de Cenoura com Chocolate',10)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- BOLO 6 -->
+
+        <article class="product-card">
+
+            <div class="product-illustration">
+
+                <div class="mini-pot">
+
+                    <div class="pot-layer chocolate"></div>
+                    <div class="pot-layer yellow"></div>
+                    <div class="pot-layer chocolate"></div>
+
+                    <div class="passion">
+                        • • •
+                    </div>
+
+                    <div class="pot-lid"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Chocolate com Maracujá</h3>
+
+                <p>
+                    Chocolate intenso com
+                    recheio de maracujá.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 10,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Bolo de Chocolate com Maracujá',10)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- BOLO 7 -->
+
+        <article class="product-card">
+
+            <div class="product-illustration">
+
+                <div class="mini-pot">
+
+                    <div class="pot-layer chocolate"></div>
+                    <div class="pot-layer cream"></div>
+                    <div class="pot-layer chocolate"></div>
+                    <div class="pot-layer cream"></div>
+
+                    <div class="two-hearts">
+                        ♡ ♡
+                    </div>
+
+                    <div class="pot-lid"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Dois Amores</h3>
+
+                <p>
+                    Chocolate e creme branco
+                    em uma combinação deliciosa.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 10,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Bolo Dois Amores',10)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONES
+========================= -->
+
+<section class="products-section brown-section" id="cones">
+
+    <div class="section-header">
+
+        <div>
+
+            <span class="eyebrow light">
+                02 · CONES TRUFADOS
+            </span>
+
+            <h2>
+                Recheios para se apaixonar
+            </h2>
+
+        </div>
+
+        <span class="price light-price">
+            R$ 7,00 cada
+        </span>
+
+    </div>
+
+
+    <div class="products-grid">
+
+
+        <!-- BRIGADEIRO -->
+
+        <article class="product-card">
+
+            <div class="product-illustration cone-area">
+
+                <div class="cone">
+
+                    <div class="cone-cream chocolate-cone">
+                        ♥
+                    </div>
+
+                    <div class="cone-body"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Brigadeiro</h3>
+
+                <p>
+                    Casquinha crocante com
+                    brigadeiro cremoso.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 7,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Cone de Brigadeiro',7)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- NINHO -->
+
+        <article class="product-card">
+
+            <div class="product-illustration cone-area">
+
+                <div class="cone">
+
+                    <div class="cone-cream ninho-cone">
+                        ♡
+                    </div>
+
+                    <div class="cone-body"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Ninho</h3>
+
+                <p>
+                    Recheio super cremoso
+                    de leite Ninho.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 7,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Cone de Ninho',7)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- NINHO MORANGO -->
+
+        <article class="product-card">
+
+            <div class="product-illustration cone-area">
+
+                <div class="cone">
+
+                    <div class="cone-cream strawberry-cone">
+                        ♥
+                    </div>
+
+                    <div class="cone-body"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Ninho com Morango</h3>
+
+                <p>
+                    Ninho cremoso com
+                    morangos fresquinhos.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 7,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Cone de Ninho com Morango',7)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- UVA -->
+
+        <article class="product-card">
+
+            <div class="product-illustration cone-area">
+
+                <div class="cone">
+
+                    <div class="cone-cream grape-cone">
+                        ●●
+                    </div>
+
+                    <div class="cone-body"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Ninho com Uva</h3>
+
+                <p>
+                    Ninho cremoso com
+                    uvas frescas.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 7,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Cone de Ninho com Uva',7)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- LIMAO -->
+
+        <article class="product-card">
+
+            <div class="product-illustration cone-area">
+
+                <div class="cone">
+
+                    <div class="cone-cream lemon-cone">
+                        ✦
+                    </div>
+
+                    <div class="cone-body"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Mousse de Limão</h3>
+
+                <p>
+                    Mousse cremoso e
+                    refrescante.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 7,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Cone de Mousse de Limão',7)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- MARACUJA -->
+
+        <article class="product-card">
+
+            <div class="product-illustration cone-area">
+
+                <div class="cone">
+
+                    <div class="cone-cream passion-cone">
+                        •••
+                    </div>
+
+                    <div class="cone-body"></div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>Maracujá</h3>
+
+                <p>
+                    Recheio cremoso com
+                    aquele toque azedinho.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 7,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Cone de Maracujá',7)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ALFAJORES
+========================= -->
+
+<section class="products-section" id="alfajores">
+
+    <div class="section-header">
+
+        <div>
+
+            <span class="eyebrow">
+                03 · ALFAJORES
+            </span>
+
+            <h2>
+                Pequenos detalhes,
+                grandes sabores.
+            </h2>
+
+        </div>
+
+        <span class="price">
+            R$ 6,00 cada
+        </span>
+
+    </div>
+
+
+    <div class="products-grid alfajor-grid">
+
+
+        <!-- ALFAJOR CHOCOLATE -->
+
+        <article class="product-card">
+
+            <div class="product-illustration">
+
+                <div class="alfajor">
+
+                    <div class="alfajor-layer top"></div>
+
+                    <div class="alfajor-layer filling"></div>
+
+                    <div class="alfajor-layer bottom"></div>
+
+                    <div class="chocolate-lines">
+                        ╱ ╲ ╱ ╲
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    Cobertura de Chocolate
+                </h3>
+
+                <p>
+                    Alfajor artesanal coberto
+                    com chocolate.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 6,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Alfajor de Chocolate',6)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- ALFAJOR BRANCO -->
+
+        <article class="product-card">
+
+            <div class="product-illustration">
+
+                <div class="alfajor white">
+
+                    <div class="alfajor-layer top"></div>
+
+                    <div class="alfajor-layer filling"></div>
+
+                    <div class="alfajor-layer bottom"></div>
+
+                    <div class="white-lines">
+                        ╱ ╲ ╱ ╲
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>
+                    Chocolate Branco
+                </h3>
+
+                <p>
+                    Alfajor artesanal com
+                    cobertura de chocolate branco.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>R$ 6,00</strong>
+
+                    <button
+                        class="add-btn"
+                        onclick="adicionarProduto('Alfajor de Chocolate Branco',6)">
+
+                        Adicionar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTATO
+========================= -->
+
+<section class="contact" id="contato">
+
+    <div class="contact-box">
+
+        <div>
+
+            <span class="eyebrow light">
+                ENCOMENDAS
+            </span>
+
+            <h2>
+                Mais que doces,
+                momentos especiais.
+            </h2>
+
+            <p>
+                Monte seu pedido e envie diretamente
+                pelo WhatsApp.
+            </p>
+
+        </div>
+
+        <a
+            href="https://wa.me/5548920027159"
+            target="_blank"
+            class="whatsapp">
+
+            💬 Fazer encomenda
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div class="footer-logo">
+
+            <span>
+                Ateliê da
+            </span>
+
+            <strong>
+                Vitória
+            </strong>
+
+            <small>
+                DOCES ARTESANAIS
+            </small>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="#bolos">Bolos de pote</a>
+            <a href="#cones">Cones trufados</a>
+            <a href="#alfajores">Alfajores</a>
+
+        </div>
+
+        <p>
+            © 2026 Ateliê da Vitória
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================
+     CARRINHO
+========================= -->
+
+<div
+    class="overlay"
+    id="overlay"
+    onclick="fecharCarrinho()">
+</div>
+
+
+<aside class="cart" id="cart">
+
+    <div class="cart-header">
+
+        <div>
+
+            <span class="eyebrow">
+                SEU PEDIDO
+            </span>
+
+            <h2>
+                Carrinho
+            </h2>
+
+        </div>
+
+        <button
+            class="close-cart"
+            onclick="fecharCarrinho()">
+
+            ×
+
+        </button>
+
+    </div>
+
+
+    <div
+        class="cart-items"
+        id="cartItems">
+
+        <div class="empty-cart">
+
+            Seu carrinho está vazio.
+
+            <br>
+
+            <span>
+                Escolha seus doces favoritos ♡
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="cart-footer">
+
+        <div class="total">
+
+            <span>
+                Total
+            </span>
+
+            <strong id="cartTotal">
+                R$ 0,00
+            </strong>
+
+        </div>
+
+        <button
+            class="checkout"
+            id="checkout"
+            onclick="finalizarPedido()">
+
+            Finalizar pelo WhatsApp
+
+        </button>
+
+    </div>
+
+</aside>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
